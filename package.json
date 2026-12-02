@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/chrome": "^0.3.7",
+    "@types/chrome": "^0.3.9",
     "@wdio/browser-runner": "^10.1.0",
     "@wdio/cli": "^10.1.0",
     "@wdio/globals": "^10.0.2",
